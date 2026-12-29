@@ -2,7 +2,7 @@
 
 Installers for ScoreCappella, for Windows.
 
-**There is no version to download yet.**
+**[Download ScoreCappella-Setup.exe](https://github.com/kickerkiat/ScoreCappella-downloads/releases/latest/download/ScoreCappella-Setup.exe)**, then open it.
 
 ## If Windows shows a warning
 
